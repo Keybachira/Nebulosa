@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Nebulosa",
+      "hasCanvas": false,
+      "bodyTextLen": 128,
+      "bodyTextHash": "f49bcea1d98a5768c1d97d071bc73825f6639eea1853532370370773a106c7b8",
+      "bodyTextPrefix": "OBSERVATÓRIO Nebulosa Oito céus reais. Arraste para orbitar, esc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Nebulosa",
+      "hasCanvas": false,
+      "bodyTextLen": 128,
+      "bodyTextHash": "f49bcea1d98a5768c1d97d071bc73825f6639eea1853532370370773a106c7b8",
+      "bodyTextPrefix": "OBSERVATÓRIO Nebulosa Oito céus reais. Arraste para orbitar, esc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: canvas disappeared"
+  ]
+}
